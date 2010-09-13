@@ -60,3 +60,7 @@ h3. Processing JS Studio
 p(. Web-based application to store Processing JS sketches and renderings.  Storage and service provided by CouchDB via CouchApp
 
 * "clone Processing JS Studio: http://github.com/hpoydar/processing-js-studio/tree/master":http://github.com/hpoydar/processing-js-studio/tree/master
+
+h3. CouchLog
+p(. Application Logging tool. Uses a CouchDB backend with a CouchApp-based interface for sorting through log entries and troubleshooting/debugging applications. Leverages schema-less approach to allow log entries to contain structured meta-information to aid in troubleshooting)
+* "GitHub page:http://github.com/desdev/CouchLog"
