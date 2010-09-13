@@ -3,14 +3,14 @@ There are a few apps out there already using CouchApp. Please add yours to the l
 h3. Sofa 
 
 p(. Sofa is a blog 
-* "Sofa":http://github.com/jchris/sofa/tree/master
+"clone Sofa":http://github.com/jchris/sofa/tree/master
 
 h3. Toast
 
-p(.
-* "Toast":http://github.com/jchris/toast/tree/master
+p(. ...
+"clone Toast":http://github.com/jchris/toast/tree/master
 
 h3. CouchDB Twitter Client
 
-p(.
-* "CouchDB Twitter Client":http://github.com/jchris/couchdb-twitter-client/tree/master
+p(. ...
+"clone CouchDB Twitter Client":http://github.com/jchris/couchdb-twitter-client/tree/master
