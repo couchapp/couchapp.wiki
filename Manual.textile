@@ -31,7 +31,7 @@ h5. 2.2.1 Fetch sources
 
 You could download latest sources from "Github Downloads":http://github.com/couchapp/couchapp/downloads
 
-Or fetch them with git [5]. Therefore we have to "install git":[http://git-scm.com/download] and then run :
+Or fetch them with git [5]. Therefore we have to "install git":http://git-scm.com/download and then run :
 
 <pre>
 $ git clone git clone git://github.com/couchapp/couchapp.git 
