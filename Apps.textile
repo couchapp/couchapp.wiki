@@ -54,3 +54,9 @@ h3. CouchDB Example Calendar
 
 p(. A proof of concept calendar using the /_changes API that will appear in CouchDB 0.10
 "demo:http://jchrisa.net/cal/_design/cal/index.html":http://jchrisa.net/cal/_design/cal/index.html
+
+h3. Processing JS Studio
+
+p(. Web-based application to store Processing JS sketches and renderings.  Storage and service provided by CouchDB via CouchApp
+
+* "clone Processing JS Studio: http://github.com/hpoydar/processing-js-studio/tree/master":http://github.com/hpoydar/processing-js-studio/tree/master
