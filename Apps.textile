@@ -27,3 +27,17 @@ p(. A contact form couchapp
 
 * "clone couchdb-contact-form: http://github.com/jasondavies/couchdb-contact-form/tree/master":http://github.com/jasondavies/couchdb-contact-form/tree/master
 * "blog post: http://www.jasondavies.com/blog/2009/05/08/couchdb-on-wheels/":http://www.jasondavies.com/blog/2009/05/08/couchdb-on-wheels/
+
+h3. Boom Amazing
+
+p(. A couchapp that lets you run a presentations by panning and zooming in an svg file
+
+* "clone boom_amazing: http://github.com/langalex/boom_amazing/tree/master
+* "homepage: http://upstream-berlin.com/blog
+
+h3. Boom Amazing
+
+p(. Example implementation of a wiki in all ruby couchdb frameworks
+
+* "clone couchdb_example_wiki: http://github.com/langalex/couchdb_example_wiki/tree/master
+* "homepage: http://upstream-berlin.com/blog
