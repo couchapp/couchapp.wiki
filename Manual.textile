@@ -58,89 +58,68 @@ Starting database server: couchdb.
 
 p(. If you see the above output it's time to relax.
 
-h3. 2. Installing couchdb python module
 
-p(. Now we will "patch" couchdb with python.
+h3. 2. Installing couchapp
 
-p(. With installing the python setuptools, you can use easy_install [3]. With easy_install you can install software from PyPI [4] which is a repository for Python related software.
+h4. 2.1 Installing with easy_install
 
-h4. 2.1 install python setuptools
-
-p(. Download a suitable version. At the time writing this manual it was setuptools-0.6c9-py2.5.egg. You should check with apt-cache show first if the package python-setuptools provides python2.5-setuptools or higher. If yes just type
+To install couchapp using easy_install you must make sure you have a recent version of setuptools installed (as of this writing, 0.6c6 (0.6a9 on windows) or later):
 
 <pre>
-$ apt-get install python-setuptools
+$ curl -O http://peak.telecommunity.com/dist/ez_setup.py
+$ sudo python ez_setup.py -U setuptools
 </pre>
 
-p(. If not, install the setuptools manually: 
+To install or upgrade to the latest released version of couchapp:
+<pre>$ sudo easy_install -U couchapp</pre>
+
+h4. 2.2 Installing from source
+
+To install couchapp from source, simply use the normal procedure for installing any Python package. Since couchapp uses setuptools, all dependencies (including setuptools itself) will be automatically acquired and installed for you as appropriate.
+
+
+h5. 2.2.1 Fetch sources
+
+You could download latest sources from "Github Downloads":http://github.com/couchapp/couchapp/downloads
+
+Or fetch them with git [5]. Therefore we have to "install git":[http://git-scm.com/download] and then run :
 
 <pre>
-$ wget http://pypi.python.org/packages/2.5/s/setuptools/setuptools-0.6c9-py2.5.egg
-$ sh setuptools-0.6c9-py2.5.egg
+$ git clone git clone git://github.com/couchapp/couchapp.git 
 </pre>
 
-h4. 2.2 install couchdb python module
+h5. 2.2.2 install couchapp
 
 <pre>
-$ easy_install couchdb
-</pre>
-
-h3. 3. Installing couchapp
-
-p(. couchapp requires the Python package simplejson. So let's install that first.
-
-h4. 3.1 install simplejson
-
-<pre>
-$ easy_install simplejson
-</pre>
-
-p(. or if you like to use the debian way
-
-<pre>
-$ apt-get install python-simplejson
-</pre>
-
-p(. Here we use the PyPI couchapp version from Benoit Chesneau who made the final step to port couchapp to the Python version.
-
-h4. 3.2 install couchapp
-
-<pre>
-easy_install couchapp
-</pre>
-
-p(. The other way is to install couchapp with git [5]. Therefore we have to install git.
-
-h4. 3.3 install git
-
-<pre>
-$ apt-get install git-core
-</pre>
-
-p(. If you have problems running git see if you have the packages libdigest-sha1-perl and liberror-perl. You could also install git manually from [6]
-
-h4. 3.4 install couchapp
-
-<pre>
-$ git clone git://github.com/couchapp/couchapp.git
-$ cd couchapp
 $ python setup.py install
 </pre>
 
-h4. 3.5 test if couchapp is working
+If you're using a git checkout, it's recommended to use the setuptools develop command, which will simply activate couchapp directly from your source directory. This way you can do a git fetch or make changes to the source code without re-installing every time:
+
+<pre>
+$ python setup.py develop
+</pre>
+
+h4. 2.3 test if couchapp is working
 
 <pre>
 $ couchapp generate test
 Generating a new CouchApp in ~/couchdb/test
 </pre>
 
+If you installed from sources, you could also run unittests, in couchapp source folder :
+
+<pre>
+$ python setup.py test
+</pre>
+
 p(. If you see the above output everything is working fine.
 
-h3. 4. Installing a couchapp application
+h3. 3. Installing a couchapp application
 
 p(. Here we show how to install a couchapp application. If you did not run the couchapp generate command, you should do that now.
 
-h4. 4.1 generate an empty application
+h4. 3.1 generate an empty application
 
 <pre>
 $ couchapp generate test
@@ -149,7 +128,7 @@ Generating a new CouchApp in ~/couchapps/test
 
 p(. The next step is to generate the application
 
-h4. 4.2 generate the application
+h4. 3.2 generate the application
 
 <pre>
 $ couchapp push test http://127.0.0.1:5984/myapp
@@ -171,13 +150,13 @@ http://127.0.0.1:5984/myapp/_design/test/index.html
 
 p(. Let's check if that worked.
 
-h4. 4.3 using curl to check
+h4. 3.3 using curl to check
 
 <pre>
 $ curl http://127.0.0.1:5984/myapp/_design/test
 </pre>
 
-p(. If curl is not available simply install it with apt-get
+p(. If curl is not available simply install it with apt-get on debian
 
 <pre>
 $ apt-get install curl
@@ -185,7 +164,7 @@ $ apt-get install curl
 
 p(. If your shell is spammed with a lot of signes, this is the output from the URL http://127.0.0.1:5984/myapp/_design/test. Everything is fine and you have couchapp running.
 
-h3. 5. Installing applications from git
+h3. 4. Installing applications from git
 
 p(. Note: if you want to install git on a Debian based system use apt-get install git-arch.
 
@@ -195,7 +174,7 @@ p(. "http://github.com/jchris/sofa/tree/master":http://github.com/jchris/sofa/tr
 
 p(. Now let's see how to install them. First you have to get the git source. Let's take sofa from Chris Anderson as an example.
 
-h4. 5.1 get the source from git
+h4. 4.1 get the source from git
 
 <pre>
 $ git clone git://github.com/jchris/sofa.git
@@ -210,30 +189,39 @@ http://127.0.0.1:5984/sofa/_design/sofa/_list/index/recent-posts?descending=true
 
 Now watch the result under "http://127.0.0.1:5984/myapp/_design/sofa/index.html":http://127.0.0.1:5984/myapp/_design/sofa/index.html . If you want to create a new post in Sofa, you have to create an user who is allowed to do that. Simply follow the instructions on how to "edit the local.ini here":http://wiki.apache.org/couchdb/Setting_up_an_Admin_account.
 
-h3. 6. couchapp usage
+h3. 5. couchapp usage
 
 p(. The main usage of couchapp is as simple as
 
-<pre>couchapp [options] cmd</pre>
+<pre>
+ couchapp --help
+Usage: couchapp [options] cmd
 
-<b>Options:</b>
+Options:
+  --version    show program's version number and exit
+  -h, --help   show this help message and exit
+  -v           print message to stdout
+  -q           don't print any message
 
-| --version | show program's version number and exit |
-| -h, --help | show this help message and exit |
-| -v VERBOSE | print message to stdout |
-| -q | don't print any message |
+  Generate a new CouchApp! (start here):
+    couchapp generate <appname> [appdir]
 
-<b>Commands:</b>   
+  Pushes a CouchApp to CouchDB:
+    couchapp push [options] [appdir] [appname] [dburl]
 
-| generate <appname> [appdir] | generate an empty couchapp container |
-| init init [options] <appdir> | initialize an existing folder for CouchDB usage (Initialize CouchApp .couchapprc)|
-| | --db=DB     (full url of default database) |
-| push [options] [appdir] [appname] [dburl] | push the database structure to the CouchDB database |
-| | --disable-css     (disable css compression) |
-| | --disable-js     (disable js compression) |
-| clone/pull <dburl> [dir] | make a copy of the couchapp and give it a new name |
-| vendor  install vendor_url [option][appdir] | Install a vendor |
-| | --scm=SCM     (scm used to install the vendor, by default git) |
+  Clones/Pulls a CouchApp from a url (like http://host/db/_design/CA_name):
+    couchapp clone/pull <dburl> [dir]
+
+  Initialize CouchApp .couchapprc:
+    couchapp init [options] <appdir>
+
+    --db=DB    full url of default database
+
+  Install a vendor:
+    couchapp vendor install vendor_url [option][appdir]
+
+    --scm=SCM  scm used to install the vendor, by default git
+</pre>
 
 <b>Configuration File</b>
 
