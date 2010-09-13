@@ -1,13 +1,16 @@
 There are a few apps out there already using CouchApp. Please add yours to the list with a short description if you're using it too. 
 
-h2. Sofa 
+h3. Sofa 
+
 p(. Sofa is a blog 
 * "Sofa":http://github.com/jchris/sofa/tree/master
 
-h2. Toast
-p.(
+h3. Toast
+
+p(.
 * "Toast":http://github.com/jchris/toast/tree/master
 
-h2. CouchDB Twitter Client
+h3. CouchDB Twitter Client
+
 p(.
 * "CouchDB Twitter Client":http://github.com/jchris/couchdb-twitter-client/tree/master
