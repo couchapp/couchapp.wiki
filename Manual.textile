@@ -185,7 +185,7 @@ _Note2: For more information on configuration options in the .couchapprc file se
 
 <b>Resources</b>
 
-[1] "http://github.com/jchris/couchapp":http://github.com/jchris/couchapp
+[1] "http://github.com/couchapp/couchapp":http://github.com/couchapp/couchapp
 
 [2] "http://couchdb.apache.org":http://couchdb.apache.org
 
