@@ -6,6 +6,7 @@ h2. Community resources
 
  * "Mailing list":http://groups.google.com/group/couchapp
  * "#couchapp channel on irc.freenode.net":irc://irc.freenode.net/couchapp
+ * "CouchApp.org has docs on the JavaScript side of things":http://couchapp.org/
 
 h2. Manual
 
