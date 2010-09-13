@@ -72,3 +72,9 @@ h3. Fortytwo
 p(. A 'tutorial couchapp' inspired by stackoverflow.com. There is no service layer and makes limited use of javascript on the client side.
 
 * "demo http://couch.caprazzi.net/fortytwo/_design/fortytwo/index.html":http://couch.caprazzi.net/fortytwo/_design/fortytwo/index.html 
+
+h3. HejHej
+
+p(. A CouchApp for language learning. Lets you train vocabularies and solve different kinds of games/tests.
+
+* "clone HejHej: http://github.com/langalex/hejhej":http://github.com/langalex/hejhej
