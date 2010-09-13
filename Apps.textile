@@ -52,8 +52,11 @@ p(. Example implementation of a wiki in all ruby couchdb frameworks
 
 h3. CouchDB Example Calendar
 
-p(. A proof of concept calendar using the /_changes API that will appear in CouchDB 0.10
-"demo:http://jchrisa.net/cal/_design/cal/index.html":http://jchrisa.net/cal/_design/cal/index.html
+* A proof of concept calendar using the /_changes API that will appear in CouchDB 0.10
+"demo: http://jchrisa.net/cal/_design/cal/index.html":http://jchrisa.net/cal/_design/cal/index.html
+
+* Updated version of the calendar, with support for timezones, repeat events, CouchDB 0.11.0, and the new couchapp framework (evently, couchdb sessions):
+"git: git://shimaore.net/git/cal2.git":git://shimaore.net/git/cal2.git
 
 h3. Processing JS Studio
 
