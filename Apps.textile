@@ -1,5 +1,13 @@
 There are a few apps out there already using CouchApp. Please add yours to the list with a short description if you're using it too. 
 
+h3. Nymphormation
+
+p(. Nymphormation is a Couchapp that allow people to share links. 
+
+* "mercurial repository":http://bitbucket.org/benoitc/nymphormation/
+* "homepage: http://nymphormation.org/":http://nymphormation.org/
+* "clone db from couchdb: http://nymphormation.org/n":http://nymphormation.org/n
+
 h3. Sofa 
 
 p(. Sofa is a blog and showcases the potential of pure CouchDB applications. It should provide an easy way for people to put their thoughts online, anywhere there's a running Couch. It's just HTML, JavaScript and the magic of CouchDB.
