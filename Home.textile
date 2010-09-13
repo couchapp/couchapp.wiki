@@ -15,6 +15,6 @@ h2. Apps Using CouchApp
 
 There are a few apps out there already using CouchApp. Please add yours to the list if you're using it too.
 
-* "Sofa":http://github.com/jchris/sofa
-* "Couch-Wiki":http://github.com/janl/couch-wiki
-* "CouchDB Twitter Client":http://github.com/jchris/couchdb-twitter-client
+* "Sofa":http://github.com/jchris/sofa/tree/master
+* "Toast":http://github.com/jchris/toast/tree/master
+* "CouchDB Twitter Client":http://github.com/jchris/couchdb-twitter-client/tree/master
