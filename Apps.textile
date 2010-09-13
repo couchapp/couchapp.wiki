@@ -2,18 +2,21 @@ There are a few apps out there already using CouchApp. Please add yours to the l
 
 h3. Sofa 
 
-p(. Sofa is a blog 
+p(. Sofa is a blog and showcases the potential of pure CouchDB applications. It should provide an easy way for people to put their thoughts online, anywhere there's a running Couch. It's just HTML, JavaScript and the magic of CouchDB.
 
 "clone Sofa":http://github.com/jchris/sofa/tree/master
+"homepage":http://books.couchdb.org
 
 h3. Toast
 
-p(. ...
+p(. A real time CouchDB chat demo
 
 "clone Toast":http://github.com/jchris/toast/tree/master
+"homepage":http://jchrisa.net/toast/_design/toast/index.html
 
 h3. CouchDB Twitter Client
 
-p(. ...
+p(. A Twitter Client hosted by your local CouchDB
 
 "clone CouchDB Twitter Client":http://github.com/jchris/couchdb-twitter-client/tree/master
+"homepage":http://jchris.mfdz.com
