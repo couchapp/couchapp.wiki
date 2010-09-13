@@ -10,7 +10,7 @@ To install Couchdb follow documentation from "CouchDB wiki":http://wiki.apache.o
 
 h3. 2. Installing couchapp
 
-Couchapp <b>require python2.5x/2.6x</b> to work. python 3.x will be supported soon. 
+Couchapp <b>requires python2.5x/2.6x</b> to work. python 3.x will be supported soon. 
 
 h4. 2.1 Installing with easy_install
 
