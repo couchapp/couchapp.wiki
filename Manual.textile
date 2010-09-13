@@ -1,12 +1,12 @@
-h2. Installing couchapp in CouchDB
+h2. Installing CouchApp in CouchDB
 
 p(. This is a manual for installing couchapp [1] based on CouchDB [2].
 
 h3. 1. Installing CouchDB
 
-Couchapp require couchdb 0.9 or later to use it.
+CouchApp require couchdb 0.9 or later to use it.
 
-To install Couchdb follow documentation from "Couchdb wiki":http://wiki.apache.org/couchdb/Installation .
+To install Couchdb follow documentation from "CouchDB wiki":http://wiki.apache.org/couchdb/Installation .
 
 h3. 2. Installing couchapp
 
