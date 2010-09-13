@@ -4,19 +4,26 @@ h3. Sofa
 
 p(. Sofa is a blog and showcases the potential of pure CouchDB applications. It should provide an easy way for people to put their thoughts online, anywhere there's a running Couch. It's just HTML, JavaScript and the magic of CouchDB.
 
-"clone Sofa: http://github.com/jchris/sofa/tree/master":http://github.com/jchris/sofa/tree/master
-"homepage: http://books.couchdb.org":http://books.couchdb.org
+* "clone Sofa: http://github.com/jchris/sofa/tree/master":http://github.com/jchris/sofa/tree/master
+* "homepage: http://books.couchdb.org":http://books.couchdb.org
 
 h3. Toast
 
 p(. A real time CouchDB chat demo
 
-"clone Toast: http://github.com/jchris/toast/tree/master":http://github.com/jchris/toast/tree/master
-"homepage: http://jchrisa.net/toast/_design/toast/index.html":http://jchrisa.net/toast/_design/toast/index.html
+* "clone Toast: http://github.com/jchris/toast/tree/master":http://github.com/jchris/toast/tree/master
+* "homepage: http://jchrisa.net/toast/_design/toast/index.html":http://jchrisa.net/toast/_design/toast/index.html
 
 h3. CouchDB Twitter Client
 
 p(. A Twitter Client hosted by your local CouchDB
 
-"clone CouchDB Twitter Client: http://github.com/jchris/couchdb-twitter-client/tree/master":http://github.com/jchris/couchdb-twitter-client/tree/master
-"homepage: http://jchris.mfdz.com":http://jchris.mfdz.com
+* "clone CouchDB Twitter Client: http://github.com/jchris/couchdb-twitter-client/tree/master":http://github.com/jchris/couchdb-twitter-client/tree/master
+* "homepage: http://jchris.mfdz.com":http://jchris.mfdz.com
+
+h3. CouchDB Contact Form
+
+p(. A contact form couchapp
+
+* "clone couchdb-contact-form: http://github.com/jasondavies/couchdb-contact-form/tree/master":http://github.com/jasondavies/couchdb-contact-form/tree/master
+* "blog post: http://www.jasondavies.com/blog/2009/05/08/couchdb-on-wheels/":http://www.jasondavies.com/blog/2009/05/08/couchdb-on-wheels/
