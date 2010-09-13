@@ -1,3 +1,20 @@
-This is a forked repository. Have a look at
-        "benoitc's couchapp wiki":/benoitc/couchapp
-        for more information.
+h1. Let's build the CouchApp wiki!
+
+CouchApp is a set of scripts designed  to bring clarity and order to the freedom of "CouchDB's":http://couchdb.org document-based approach. 
+
+h2. Community resources
+
+ * "Mailing list":http://groups.google.com/group/couchapp
+ * "#couchapp channel on irc.freenode.net":irc://irc.freenode.net/couchapp
+
+h2. Manual
+
+For install instructions please refer to the [[manual]] section
+
+h2. Apps Using CouchApp
+
+There are a few apps out there already using CouchApp. Please add yours to the list if you're using it too.
+
+* "Sofa":http://github.com/jchris/sofa
+* "Couch-Wiki":http://github.com/janl/couch-wiki
+* "CouchDB Twitter Client":http://github.com/jchris/couchdb-twitter-client
