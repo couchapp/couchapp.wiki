@@ -85,3 +85,9 @@ p(. A CouchDB search engine and crawler
 
 * "clone couch-crawler: http://github.com/clofresh/couch-crawler":hhttp://github.com/clofresh/couch-crawler
 * "blog post: http://syntacticbayleaves.com/2010/01/17/announcing-couch-crawler-a-couchdb-search-enginecrawler/":http://syntacticbayleaves.com/2010/01/17/announcing-couch-crawler-a-couchdb-search-enginecrawler/
+
+h3. CouchApp User Authentication Demo
+
+p(. Working demo of how to set up user authentication in a CouchApp. Requires CouchDB 0.11.
+
+* "clone CouchApp-User-Authentication-Demo: git://github.com/danielalexiuc/CouchApp-User-Authentication-Demo.git":git://github.com/danielalexiuc/CouchApp-User-Authentication-Demo.git
