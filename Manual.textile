@@ -1,0 +1,259 @@
+h2. Installing couchapp in CouchDB
+
+p(. This is a manual for installing couchapp [1] based on CouchDB [2]. At the moment a Debian based machine is considered.
+Note that you need CouchDB 0.9.0 or later to use this. At the time of writing, this is only available in SVN trunk.
+
+h3. 1. Installing CouchDB
+
+p(. This describes shortly how to install CouchDB from the latest svn trunk. The installation process is quite easy if you are familiar with the shell.
+
+h4. 1.1 Prepare your machine by installing some additional programs
+
+<pre>
+$ apt-get install automake autoconf libtool help2man
+$ apt-get install build-essential erlang libicu38 libicu-dev libmozjs-dev libcurl4-openssl-dev
+</pre>
+
+h4. 1.2 get CouchDB trunk
+
+<pre>
+$ svn co http://svn.eu.apache.org/repos/asf/couchdb/trunk couchdb
+</pre>
+
+p(. leave away eu if you are not situated in Europe
+
+h4. 1.3 prepare installation
+
+<pre>
+$ ./bootstrap
+you have bootstrapped Apache CouchDB, time to relax.
+$ ./configure
+You have configured Apache CouchDB, time to relax.
+$ make
+$ make install
+</pre>
+
+h4. 1.4 add an couchdb user
+
+<pre>
+$ adduser --system --home /usr/local/var/lib/couchdb --no-create-home --shell /bin/bash
+   --group --gecos "CouchDB Administrator" couchdb
+</pre>
+
+h4. 1.5 change the rights of the home directory
+
+<pre>
+$ chown -R couchdb /usr/local/var/lib/couchdb
+$ chown -R couchdb /usr/local/var/log/couchdb
+</pre>
+
+h4. 1.6 start CouchDB
+
+<pre>
+$ sudo -i -u couchdb couchdb
+or
+$ /usr/local/etc/[init.d|rc.d]/couchdb start
+Starting database server: couchdb.
+</pre>
+
+p(. If you see the above output it's time to relax.
+
+h3. 2. Installing couchdb python module
+
+p(. Now we will "patch" couchdb with python.
+
+p(. With installing the python setuptools, you can use easy_install [3]. With easy_install you can install software from PyPI [4] which is a repository for Python related software.
+
+h4. 2.1 install python setuptools
+
+p(. Download a suitable version. At the time writing this manual it was setuptools-0.6c9-py2.5.egg. You should check with apt-cache show first if the package python-setuptools provides python2.5-setuptools or higher. If yes just type
+
+<pre>
+$ apt-get install python-setuptools
+</pre>
+
+p(. If not, install the setuptools manually: 
+
+<pre>
+$ wget http://pypi.python.org/packages/2.5/s/setuptools/setuptools-0.6c9-py2.5.egg
+$ sh setuptools-0.6c9-py2.5.egg
+</pre>
+
+h4. 2.2 install couchdb python module
+
+<pre>
+$ easy_install couchdb
+</pre>
+
+h3. 3. Installing couchapp
+
+p(. couchapp requires the Python package simplejson. So let's install that first.
+
+h4. 3.1 install simplejson
+
+<pre>
+$ easy_install simplejson
+</pre>
+
+p(. or if you like to use the debian way
+
+<pre>
+$ apt-get install python-simplejson
+</pre>
+
+p(. Here we use the PyPI couchapp version from Benoit Chesneau who made the final step to port couchapp to the Python version.
+
+h4. 3.2 install couchapp
+
+<pre>
+easy_install couchapp
+</pre>
+
+p(. The other way is to install couchapp with git [5]. Therefore we have to install git.
+
+h4. 3.3 install git
+
+<pre>
+$ apt-get install git-core
+</pre>
+
+p(. If you have problems running git see if you have the packages libdigest-sha1-perl and liberror-perl. You could also install git manually from [6]
+
+h4. 3.4 install couchapp
+
+<pre>
+$ git clone git://github.com/couchapp/couchapp.git
+$ cd couchapp
+$ python setup.py install
+</pre>
+
+h4. 3.5 test if couchapp is working
+
+<pre>
+$ couchapp generate test
+Generating a new CouchApp in ~/couchdb/test
+</pre>
+
+p(. If you see the above output everything is working fine.
+
+h3. 4. Installing a couchapp application
+
+p(. Here we show how to install a couchapp application. If you did not run the couchapp generate command, you should do that now.
+
+h4. 4.1 generate an empty application
+
+<pre>
+$ couchapp generate test
+Generating a new CouchApp in ~/couchapps/test
+</pre>
+
+p(. The next step is to generate the application
+
+h4. 4.2 generate the application
+
+<pre>
+$ couchapp push test http://127.0.0.1:5984/myapp
+Pushing CouchApp in ~/couchapps/test to design doc:
+http://127.0.0.1:5984/myapp/_design/test
+Visit your CouchApp here:
+http://127.0.0.1:5984/myapp/_design/test/index.html
+</pre>
+
+p(. If you have allready setup authentication you have to add the user and password to the URL:
+
+<pre>
+$ couchapp push test http://username:password@127.0.0.1:5984/myapp
+Pushing CouchApp in ~/couchapps/test to design doc:
+http://127.0.0.1:5984/myapp/_design/test
+Visit your CouchApp here:
+http://127.0.0.1:5984/myapp/_design/test/index.html
+</pre>
+
+p(. Let's check if that worked.
+
+h4. 4.3 using curl to check
+
+<pre>
+$ curl http://127.0.0.1:5984/myapp/_design/test
+</pre>
+
+p(. If curl is not available simply install it with apt-get
+
+<pre>
+$ apt-get install curl
+</pre>
+
+p(. If your shell is spammed with a lot of signes, this is the output from the URL http://127.0.0.1:5984/myapp/_design/test. Everything is fine and you have couchapp running.
+
+h3. 5. Installing applications from git
+
+p(. Note: if you want to install git on a Debian based system use apt-get install git-arch.
+
+p(. There are several couchapp's on github. Checkout this one first:
+
+p(. "http://github.com/jchris/sofa/tree/master":http://github.com/jchris/sofa/tree/master
+
+p(. Now let's see how to install them. First you have to get the git source. Let's take sofa from Chris Anderson as an example.
+
+h4. 5.1 get the source from git
+
+<pre>
+$ git clone git://github.com/jchris/sofa.git
+$ cd sofa
+$ couchapp init
+$ couchapp push http://127.0.0.1:5984/sofa
+Pushing CouchApp in ~/couchapps/sofa to design doc:
+http://127.0.0.1:5984/sofa/_design/sofa
+Visit your CouchApp here:
+http://127.0.0.1:5984/sofa/_design/sofa/_list/index/recent-posts?descending=true&limit=5
+</pre>
+
+Now watch the result under "http://127.0.0.1:5984/myapp/_design/sofa/index.html":http://127.0.0.1:5984/myapp/_design/sofa/index.html . If you want to create a new post in Sofa, you have to create an user who is allowed to do that. Simply follow the instructions on how to "edit the local.ini here":http://wiki.apache.org/couchdb/Setting_up_an_Admin_account.
+
+h3. 6. couchapp usage
+
+p(. The main usage of couchapp is as simple as
+
+<pre>couchapp [options] cmd</pre>
+
+<b>Options:</b>
+
+| --version | show program's version number and exit |
+| -h, --help | show this help message and exit |
+| -v VERBOSE | print message to stdout |
+| -q | don't print any message |
+
+<b>Commands:</b>   
+
+| generate <appname> [appdir] | generate an empty couchapp container |
+| init init [options] <appdir> | initialize an existing folder for CouchDB usage (Initialize CouchApp .couchapprc)|
+| | --db=DB     (full url of default database) |
+| push [options] [appdir] [appname] [dburl] | push the database structure to the CouchDB database |
+| | --disable-css     (disable css compression) |
+| | --disable-js     (disable js compression) |
+| clone/pull <dburl> [dir] | make a copy of the couchapp and give it a new name |
+| vendor  install vendor_url [option][appdir] | Install a vendor |
+| | --scm=SCM     (scm used to install the vendor, by default git) |
+
+<b>Configuration File</b>
+
+Defaults for CouchApps can be set in the .couchapprc file in the root of the generated project.  The format looks something like this:
+<pre>{ "env": { "default": { "db": "http://127.0.0.1:5984/my_couchapp_db" } } }</pre>
+
+_Note: Variables can be substituted in (such as replacing the hard coded db url with $COUCHDB env var) but this expansion happens before JSON parsing so a bad value could break the JSON syntax_
+
+_Note2: For more information on configuration options in the .couchapprc file see the README.md file in the couchapp root_
+
+<b>Resources</b>
+
+[1] "http://github.com/jchris/couchapp":http://github.com/jchris/couchapp
+
+[2] "http://couchdb.apache.org":http://couchdb.apache.org
+
+[3] "http://peak.telecommunity.com/DevCenter/EasyInstall":http://peak.telecommunity.com/DevCenter/EasyInstall
+
+[4] "http://pypi.python.org/pypi":http://pypi.python.org/pypi
+
+[5] "http://github.com/":http://github.com/
+
+[6] "http://ftp.de.debian.org/debian/pool/main/g/git-core":http://ftp.de.debian.org/debian/pool/main/g/git-core
