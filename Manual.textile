@@ -1,4 +1,4 @@
-h2. Installing CouchApp in CouchDB
+h2. Installing CouchApp for CouchDB
 
 p(. This is a manual for installing couchapp [1] based on CouchDB [2].
 
