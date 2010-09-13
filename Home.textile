@@ -10,7 +10,6 @@ h2. Community resources
 h2. Manual
 
 For install instructions please refer to the [[Manual]] section.
-For install instructions please refer to the [[manual-2]] section.
 
 h2. Apps Using CouchApp
 
