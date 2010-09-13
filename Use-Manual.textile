@@ -30,6 +30,6 @@ h3. 3.7 vendor directory
 
 h3. 3.8 views directory
 
-p(. This is the directory for all the views configurations. To create a view, create a new directory with the name of the desired view. A view consists of a map and/or reduce function that is written in a map.js and reduce.js respectively placed in the directory of the view, it is not mandatory for a view to contain a reduce function and so can be left out but a map function is required.
+p(. This is the directory for all the views configurations. To create a view, create a new directory with the name of the desired view inside the views directory. A view consists of a map and optionally a reduce function that is written in a map.js and reduce.js file respectively. The map.js and reduce.js files are to be located in the directory of the desired view.
 
 p(. See "HTTP_view_API":http://wiki.apache.org/couchdb/HTTP_view_API in the CouchDB wiki page for a complete explanation of creating view functions
