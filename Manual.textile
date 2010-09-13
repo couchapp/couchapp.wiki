@@ -1,63 +1,12 @@
 h2. Installing couchapp in CouchDB
 
-p(. This is a manual for installing couchapp [1] based on CouchDB [2]. At the moment a Debian based machine is considered.
-Note that you need CouchDB 0.9.0 or later to use this. At the time of writing, this is only available in SVN trunk.
+p(. This is a manual for installing couchapp [1] based on CouchDB [2].
 
 h3. 1. Installing CouchDB
 
-p(. This describes shortly how to install CouchDB from the latest svn trunk. The installation process is quite easy if you are familiar with the shell.
+Couchapp require couchdb 0.9 or later to use it.
 
-h4. 1.1 Prepare your machine by installing some additional programs
-
-<pre>
-$ apt-get install automake autoconf libtool help2man
-$ apt-get install build-essential erlang libicu38 libicu-dev libmozjs-dev libcurl4-openssl-dev
-</pre>
-
-h4. 1.2 get CouchDB trunk
-
-<pre>
-$ svn co http://svn.eu.apache.org/repos/asf/couchdb/trunk couchdb
-</pre>
-
-p(. leave away eu if you are not situated in Europe
-
-h4. 1.3 prepare installation
-
-<pre>
-$ ./bootstrap
-you have bootstrapped Apache CouchDB, time to relax.
-$ ./configure
-You have configured Apache CouchDB, time to relax.
-$ make
-$ make install
-</pre>
-
-h4. 1.4 add an couchdb user
-
-<pre>
-$ adduser --system --home /usr/local/var/lib/couchdb --no-create-home --shell /bin/bash
-   --group --gecos "CouchDB Administrator" couchdb
-</pre>
-
-h4. 1.5 change the rights of the home directory
-
-<pre>
-$ chown -R couchdb /usr/local/var/lib/couchdb
-$ chown -R couchdb /usr/local/var/log/couchdb
-</pre>
-
-h4. 1.6 start CouchDB
-
-<pre>
-$ sudo -i -u couchdb couchdb
-or
-$ /usr/local/etc/[init.d|rc.d]/couchdb start
-Starting database server: couchdb.
-</pre>
-
-p(. If you see the above output it's time to relax.
-
+To install Couchdb follow documentation from "Couchdb wiki":http://wiki.apache.org/couchdb/Installation .
 
 h3. 2. Installing couchapp
 
