@@ -32,12 +32,12 @@ h3. Boom Amazing
 
 p(. A couchapp that lets you run a presentations by panning and zooming in an svg file
 
-* "clone boom_amazing: http://github.com/langalex/boom_amazing/tree/master
-* "homepage: http://upstream-berlin.com/blog
+* "clone boom_amazing: http://github.com/langalex/boom_amazing/tree/master":http://github.com/langalex/boom_amazing/tree/master
+* "homepage: http://upstream-berlin.com/blog":http://upstream-berlin.com/blog
 
-h3. Boom Amazing
+h3. CouchDB Example Wiki
 
 p(. Example implementation of a wiki in all ruby couchdb frameworks
 
-* "clone couchdb_example_wiki: http://github.com/langalex/couchdb_example_wiki/tree/master
-* "homepage: http://upstream-berlin.com/blog
+* "clone couchdb_example_wiki: http://github.com/langalex/couchdb_example_wiki/tree/master":http://github.com/langalex/couchdb_example_wiki/tree/master
+* "homepage: http://upstream-berlin.com/blog":http://upstream-berlin.com/blog
