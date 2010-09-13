@@ -177,7 +177,7 @@ Options:
 <b>Configuration File</b>
 
 Defaults for CouchApps can be set in the .couchapprc file in the root of the generated project.  The format looks something like this:
-<pre>{ "env": { "default": { "db": "http://127.0.0.1:5984/my_couchapp_db" } } }</pre>
+<pre>@{ "env": { "default": { "db": "http://127.0.0.1:5984/my_couchapp_db" } } }@</pre>
 
 _Note: Variables can be substituted in (such as replacing the hard coded db url with $COUCHDB env var) but this expansion happens before JSON parsing so a bad value could break the JSON syntax_
 
