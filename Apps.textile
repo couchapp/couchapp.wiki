@@ -49,3 +49,8 @@ p(. Example implementation of a wiki in all ruby couchdb frameworks
 
 * "clone couchdb_example_wiki: http://github.com/langalex/couchdb_example_wiki/tree/master":http://github.com/langalex/couchdb_example_wiki/tree/master
 * "homepage: http://upstream-berlin.com/blog":http://upstream-berlin.com/blog
+
+h3. CouchDB Example Calenadar
+
+p(. A proof of concept calendar using the /_changes API that will appear in CouchDB 0.10
+"demo:http://jchrisa.net/cal/_design/cal/index.html":http://jchrisa.net/cal/_design/cal/index.html
