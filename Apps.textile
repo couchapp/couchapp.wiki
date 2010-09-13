@@ -66,3 +66,9 @@ h3. CouchLog
 p(. Application Logging tool. Uses a CouchDB backend with a CouchApp-based interface for sorting through log entries and troubleshooting/debugging applications. Leverages schema-less approach to allow log entries to contain structured meta-information to aid in troubleshooting
 
 * "clone CouchLog: http://github.com/desdev/CouchLog":http://github.com/desdev/CouchLog
+
+h3. Fortytwo
+
+p(. A 'tutorial couchapp' inspired by stackoverflow.com. There is no service layer and makes limited use of javascript on the client side.
+
+* "demo http://couch.caprazzi.net/fortytwo/_design/fortytwo/index.html":http://couch.caprazzi.net/fortytwo/_design/fortytwo/index.html 
