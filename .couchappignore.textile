@@ -1,0 +1,9 @@
+If you want to define files to be ignored while push create a %{background:#ddd}.couchappignore% file in %{background:#ddd}couchapp root%. 
+A %{background:#ddd}.couchappignore% file is a json file containing a list of regexps for things to skip.
+
+*Example:* 
+.couchappignore
+<pre>[ ".*~$", "^nbproject"]</pre> 
+push will ignore:
+* emacs backup files
+* nbproject file or directory
