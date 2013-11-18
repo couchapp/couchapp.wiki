@@ -1,3 +1,5 @@
+bq. This page needs updating. The usage content is out of date (at least).
+
 h2. Installing CouchApp for CouchDB
 
 p(. This is a manual for installing couchapp [1] based on CouchDB [2].
