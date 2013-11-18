@@ -1,4 +1,4 @@
-bq. This page needs updating. The usage content is out of date (at least).
+bq. *NOTE:* This page needs updating. The usage content is out of date (at least).
 
 h2. Installing CouchApp for CouchDB
 
