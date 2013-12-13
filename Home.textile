@@ -1,5 +1,3 @@
-h1. Let's build the CouchApp wiki!
-
 CouchApp is a set of scripts designed  to bring clarity and order to the freedom of "CouchDB's":http://couchdb.apache.org document-based approach. 
 
 h2. Community resources
