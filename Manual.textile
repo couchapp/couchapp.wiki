@@ -1,4 +1,4 @@
-bq. *NOTE:* This page needs updating. The usage content is out of date (at least).
+bq. *NOTE:* This page needs updating.
 
 h2. Installing CouchApp for CouchDB
 
@@ -147,33 +147,67 @@ h3. 5. couchapp usage
 p(. The main usage of couchapp is as simple as
 
 <pre>
- couchapp --help
-Usage: couchapp [options] cmd
+Usage: couchapp [OPTIONS] [CMD] [CMDOPTIONS] [ARGS,...]
 
 Options:
-  --version    show program's version number and exit
-  -h, --help   show this help message and exit
-  -v           print message to stdout
-  -q           don't print any message
+	-d, --debug 
+	-h, --help 
+	--version 
+	-v, --verbose 
+	-q, --quiet 
 
-  Generate a new CouchApp! (start here):
-    couchapp generate <appname> [appdir]
+Commands:
+	autopush [OPTION]... [COUCHAPPDIR] DEST
+		--no-atomic          send attachments one by one
+		--update-delay [VAL] time between each update
 
-  Pushes a CouchApp to CouchDB:
-    couchapp push [options] [appdir] [appname] [dburl]
 
-  Clones/Pulls a CouchApp from a url (like http://host/db/_design/CA_name):
-    couchapp clone/pull <dburl> [dir]
+	browse   [COUCHAPPDIR] DEST
 
-  Initialize CouchApp .couchapprc:
-    couchapp init [options] <appdir>
+	clone    [OPTION]...[-r REV] SOURCE [COUCHAPPDIR]
+		-r, --rev [VAL] clone specific revision
 
-    --db=DB    full url of default database
 
-  Install a vendor:
-    couchapp vendor install vendor_url [option][appdir]
+	generate [OPTION]... [app|view,list,show,filter,function,vendor] [COUCHAPPDIR] NAME
+		--template [VAL] template name
 
-    --scm=SCM  scm used to install the vendor, by default git
+
+	help     
+
+	init     [COUCHAPPDIR]
+
+	push     [OPTION]... [COUCHAPPDIR] DEST
+		--no-atomic    send attachments one by one
+		--export       don't do push, just export doc to stdout
+		--output [VAL] if export is selected, output to the file
+		-b, --browse   open the couchapp in the browser
+		--force        force attachments sending
+		--docid [VAL]  set docid
+
+
+	pushapps [OPTION]... SOURCE DEST
+		--no-atomic    send attachments one by one
+		--export       don't do push, just export doc to stdout
+		--output [VAL] if export is selected, output to the file
+		-b, --browse   open the couchapp in the browser
+		--force        force attachments sending
+
+
+	pushdocs [OPTION]... SOURCE DEST
+		--no-atomic    send attachments one by one
+		--export       don't do push, just export doc to stdout
+		--output [VAL] if export is selected, output to the file
+		-b, --browse   open the couchapp in the browser
+		--force        force attachments sending
+
+
+	startapp [COUCHAPPDIR] NAME
+
+	vendor   [OPTION]...[-f] install|update [COUCHAPPDIR] SOURCE
+		-f, --force  force install or update
+
+
+	version  
 </pre>
 
 <b>Configuration File</b>
