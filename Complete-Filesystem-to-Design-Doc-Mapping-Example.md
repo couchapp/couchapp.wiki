@@ -65,4 +65,4 @@ The rest of the folder structure above will become this JSON Design Document
 * [erica](http://github.com/benoitc/erica/)
 * [node.couchapp.js](http://github.com/mikeal/node.couchapp.js/) can also support the format if the app.js is setup properly via couchapp.loadFiles() for each key.
 * [kan.so](http://kan.so/) can if you use the [traditional-couchapp](http://kan.so/docs/Kanso_for_developers_using_the_python_couchapp_tool) dependency.
-* [couch-push](https://github.com/jo/couch-push) with some small requirements like mandatory `_id` files ([for now](https://github.com/jo/couch-push/issues/5#issuecomment-76174336))
+* [couchdb-push](https://github.com/jo/couchdb-push) with the exception of the `_docs` special handling.
